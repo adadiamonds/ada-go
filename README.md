@@ -1,4 +1,4 @@
-# ada-go
+# adadiamonds-go
 
 Official Go client for the [Ada Diamonds](https://www.adadiamonds.com) API: live lab grown diamond inventory, engagement ring settings, fine jewelry, showrooms, and the diamond buying guides.
 
@@ -12,7 +12,7 @@ Standard library only (`net/http`, `encoding/json`). Go 1.21 or newer.
 ## Install
 
 ```bash
-go get github.com/adadiamonds/ada-go
+go get github.com/adadiamonds/adadiamonds-go
 ```
 
 Reading the catalog needs no account and no API key (120 requests per minute). An API key raises that to 600 and unlocks the write endpoints. Every price is in US dollars.
@@ -28,7 +28,7 @@ import (
 	"context"
 	"fmt"
 
-	ada "github.com/adadiamonds/ada-go"
+	ada "github.com/adadiamonds/adadiamonds-go"
 )
 
 func main() {

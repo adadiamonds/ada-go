@@ -28,7 +28,7 @@ import (
 )
 
 // Version is the client version, sent in the User-Agent header.
-const Version = "0.1.0"
+const Version = "0.1.1"
 
 // DefaultBaseURL is the production host.
 const DefaultBaseURL = "https://www.adadiamonds.com"

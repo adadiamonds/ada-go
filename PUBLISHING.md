@@ -2,13 +2,13 @@
 
 Go modules have no registry to upload to: a module is published the moment a
 public git repository with a `go.mod` at its root carries a semver tag. The
-module path is `github.com/adadiamonds/ada-go`, so the public repository must
+module path is `github.com/adadiamonds/adadiamonds-go`, so the public repository must
 live at exactly that address. It is a snapshot mirror of this folder, in the
 same way `adadiamonds/agent-tools` mirrors `packages/ada-agent-tools`.
 
 ## One-time setup (Cesar)
 
-1. Create the PUBLIC repository `adadiamonds/ada-go` on GitHub (empty, no
+1. Create the PUBLIC repository `adadiamonds/adadiamonds-go` on GitHub (empty, no
    README; the first sync fills it). Description: "Official Go client for the
    Ada Diamonds API". Website: https://www.adadiamonds.com/developers.
 2. Add the repository to the `AGENT_TOOLS_SYNC_TOKEN` fine-grained token's
@@ -35,9 +35,9 @@ the first time anyone fetches it; warm them right away so the package page
 exists before agents look for it:
 
 ```bash
-curl -s https://proxy.golang.org/github.com/adadiamonds/ada-go/@v/v0.1.0.info
-curl -s https://sum.golang.org/lookup/github.com/adadiamonds/ada-go@v0.1.0
-open https://pkg.go.dev/github.com/adadiamonds/ada-go
+curl -s https://proxy.golang.org/github.com/adadiamonds/adadiamonds-go/@v/v0.1.0.info
+curl -s https://sum.golang.org/lookup/github.com/adadiamonds/adadiamonds-go@v0.1.0
+open https://pkg.go.dev/github.com/adadiamonds/adadiamonds-go
 ```
 
 pkg.go.dev shows the README, the license, and the repository link; the README

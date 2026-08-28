@@ -1,3 +1,3 @@
-module github.com/adadiamonds/ada-go
+module github.com/adadiamonds/adadiamonds-go
 
 go 1.21
